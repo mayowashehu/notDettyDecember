@@ -1,4 +1,4 @@
-package dettyJava.day2.dinner;
+
 public class SecondLargest {
 
     public static int secondLargest(int[] collection) {

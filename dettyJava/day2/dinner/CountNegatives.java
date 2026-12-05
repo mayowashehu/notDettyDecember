@@ -1,4 +1,4 @@
-package dettyJava.day2.dinner;
+
 public class CountNegatives {
 
     public static int countNegatives(int[] collection) {
