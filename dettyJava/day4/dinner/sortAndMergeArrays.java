@@ -5,15 +5,15 @@ public class sortAndMergeArrays {
 
  public static int[] sortArray(int[] collections){
     for (int index = 0; index < collections.length; index++){
-        int tempIndex = 1 + index;
-        int tempElement = 0;
-        while (tempIndex < collections.length) {
-            if(collections[index] > collections[tempIndex]){
-                tempElement = collections[index];
-                collections[index] = collections[tempIndex];
-                collections[tempIndex] = tempElement;
+        int nextElementIndex = 1 + index;
+        int currentElement = 0;
+        while (nextElementIndex < collections.length) {
+            if(collections[index] > collections[nextElementIndex]){
+                currentElement = collections[index];
+                collections[index] = collections[nextElementIndex];
+                collections[nextElementIndex] = currentElement;
             }
-            tempIndex++;
+            nextElementIndex++;
         }
     }
     return collections;
